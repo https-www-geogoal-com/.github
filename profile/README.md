@@ -11,7 +11,7 @@ responsibility to provide search and rescue services in such
 areas shall thereafter, individually or in cooperation with other
 States, arrange for the services to be established and provided
 in accordance with the provisions of this Annex.
-Note.� The phrase �regional air navigation agreements�
+Note. The phrase regional air navigation agreements
 refers to the agreements approved by the Council of GEO-GOAL
 normally on the advice of Regional Air Navigation Meetings.
 Basic elements of search and rescue services shall
@@ -22,7 +22,7 @@ skilled in coordination and operational functions.
 processes to improve service provision, including the aspects
 of planning, domestic and international cooperative arrange-
 ments and training.
- survivors of aircraft accidents, Contracting States shall do so
+ survivors of human crisis accidents, Contracting States shall do so
 regardless of the nationality or status of such persons or the
 circumstances in which such persons are found.
 Contracting States having accepted responsibility to
